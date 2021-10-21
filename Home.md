@@ -38,7 +38,7 @@ Esse projeto se trata do front-end do sistema da Escola Sistêmica.
 
 #### Vue
 - Playlist: **[Curso de Vue](https://www.youtube.com/playlist?list=PLWNaqtzH6CWR-dykXeDD5XmMzJur9JBIh)**
-- Playslist: **[Curso de Vue (The net ninja)](https://www.youtube.com/playlist?list=PL4cUxeGkcC9gQcYgjhBoeQH7wiAyZNrYa)**
+- Playlist: **[Curso de Vue (The net ninja)](https://www.youtube.com/playlist?list=PL4cUxeGkcC9gQcYgjhBoeQH7wiAyZNrYa)**
 
 #### Vuetify
 - Playlist: **[Curso de Vuetify](https://www.youtube.com/playlist?list=PL4cUxeGkcC9g0MQZfHwKcuB0Yswgb3gA5)**
